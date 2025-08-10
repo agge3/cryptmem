@@ -1,0 +1,29 @@
+# binaries
+Test/server
+Test/client
+
+# kernel module build
+Module/.Module.symvers.cmd
+Module/.cryptmem.ko.cmd
+Module/.cryptmem.mod.cmd
+Module/.cryptmem.mod.o.cmd
+Module/.cryptmem.o.cmd
+Module/.modules.order.cmd
+Module/Module.symvers
+Module/cryptmem.ko
+Module/cryptmem.mod
+Module/cryptmem.mod.c
+Module/cryptmem.mod.o
+Module/cryptmem.o
+Module/modules.order
+
+# accidentally make module on gentoo, and gentoo handles things WAY differently
+Module/..module-common.o.cmd
+Module/.module-common.o
+
+# Test output files
+Test/out
+Module/out
+
+# write-up artifacts
+img
